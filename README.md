@@ -4,7 +4,7 @@ Desenvolvedor Backend / Full Stack focado em **PHP, MySQL e automação** — ve
 
 ## O que eu construo
 
-Sistemas para problemas reais de empresas, não só exercícios — controle de acesso integrado a hardware físico, canal de denúncias em conformidade legal, e monitoramento de inventário de TI com agente distribuído.
+Sistemas para problemas reais de empresas, não só exercícios — controle de acesso integrado a hardware físico e canal de denúncias em conformidade legal, com um terceiro projeto de gestão de inventário de TI (agente desktop multi-cliente) em desenvolvimento.
 
 - 🔐 **Segurança como padrão** — sessões seguras, hash de senha, rate limiting, princípio do menor privilégio
 - 🗄️ **PHP + MySQL** no backend, com queries preparadas e migrações versionadas
@@ -15,7 +15,6 @@ Sistemas para problemas reais de empresas, não só exercícios — controle de 
 
 | Projeto | O quê | Stack |
 |---|---|---|
-| [nexusti](https://github.com/gabrielwesley4152-GW/nexusti) | Gestão de inventário de TI com agente desktop multi-cliente, sistema de chamados e auto-descoberta de máquinas | PHP · MySQL · JS · Python |
 | [incontrol-portfolio](https://github.com/gabrielwesley4152-GW/incontrol-portfolio) | Controle de acesso corporativo integrado a reconhecimento facial, com sincronização multi-unidade | PHP · MySQL · Python |
 | [canal-etica-portfolio](https://github.com/gabrielwesley4152-GW/canal-etica-portfolio) | Canal de denúncias anônimas com fluxo de apuração e geração de documentos, conforme a Lei 14.457/2022 | PHP · MySQL |
 
