@@ -68,4 +68,5 @@ São versões públicas e generalizadas: **nenhum dado de cliente, funcionário 
 Tem uma rotina que toma tempo da sua equipe, ou um sistema que precisa conversar com outro?
 **Me conte o problema e eu digo como resolveria, sem compromisso.**
 
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-(82)%2099602--1569-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5582996021569)
 [![E-mail](https://img.shields.io/badge/E--mail-gabrielwesley4152%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielwesley4152@gmail.com)
