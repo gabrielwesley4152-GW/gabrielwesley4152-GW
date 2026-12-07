@@ -31,6 +31,7 @@ São versões públicas e generalizadas: **nenhum dado de cliente, funcionário 
 | 🍽️ [**Controle de Acesso e Refeitório**](https://github.com/gabrielwesley4152-GW/incontrol-portfolio) | Leituras de faciais e catracas de várias unidades viram um painel de refeições, sem contagem em dobro. | PHP · MySQL · Python |
 | 📡 [**Monitor de Links**](https://github.com/gabrielwesley4152-GW/monitor-links-portfolio) | A TI só sabia que a internet de uma filial caiu quando alguém ligava. Agora recebe alerta por unidade e por operadora. | Prometheus · Grafana · Python · API Meraki |
 | ✅ [**Checklist Diário de TI**](https://github.com/gabrielwesley4152-GW/checklist-ti-portfolio) | A conferência diária de servidores e câmeras era feita "no olho". Agora o sistema testa sozinho e guarda o histórico. | PHP · SQLite · JavaScript |
+| 💈 [**Site + Agendamento para Barbearia**](https://github.com/gabrielwesley4152-GW/barbearia-agendamento-portfolio) | O cliente perguntava "tem horário?" por mensagem e a agenda vivia no caderno. Agora agenda sozinho pelo site e o dono recebe notificação no celular. | PHP · MySQL · PWA |
 | ⚖️ [**Canal de Ética e Denúncias**](https://github.com/gabrielwesley4152-GW/canal-etica-portfolio) | Canal anônimo exigido pela Lei 14.457/2022, com apuração e geração dos documentos em Word. | PHP · MySQL |
 | 📺 [**Painel Nexus**](https://github.com/gabrielwesley4152-GW/nexus-painel-portfolio) | O painel de produção na TV da fábrica vivia deslogado. Agora loga sozinho por turno e ninguém mexe nele. | AutoHotkey · PowerShell |
 
